@@ -1,0 +1,247 @@
+/* ===== Basic ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.7;
+  color: #3a2328;
+  background: #f7f7f7;
+}
+
+/* ===== Banner ===== */
+header img {
+  display: block;
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+/* ===== Menu (sticks to the top) ===== */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #6e1428;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+nav a {
+  display: block;
+  padding: 9px 20px;
+  color: #fbeff1;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ===== Main area ===== */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #6e1428;
+  font-size: 2.2rem;
+}
+
+h2 {
+  color: #6e1428;
+}
+
+h3 {
+  color: #8c1c35;
+}
+
+/* ===== White cards ===== */
+section {
+  background: white;
+  border-radius: 24px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+article {
+  background: #fafafa;
+  border-radius: 20px;
+  padding: 22px 26px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Cards side by side */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+/* ===== Quote ===== */
+blockquote {
+  background: #f3f3f3;
+  border-left: 6px solid #8c1c35;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-style: italic;
+}
+
+/* ===== Buttons and links ===== */
+a {
+  color: #8c1c35;
+}
+
+button,
+.btn {
+  display: inline-block;
+  padding: 11px 24px;
+  background: #8c1c35;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+  background: #6e1428;
+}
+
+/* ===== Table ===== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: white;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #6e1428;
+  padding-bottom: 10px;
+}
+
+th,
+td {
+  border: 1px solid #dddddd;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+th {
+  background: #8c1c35;
+  color: white;
+}
+
+tr:nth-child(even) td {
+  background: #f7f7f7;
+}
+
+/* ===== Photos ===== */
+figure {
+  display: inline-block;
+  margin: 10px;
+  text-align: center;
+}
+
+figure img {
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+figcaption {
+  font-size: 14px;
+  color: #777;
+}
+
+video {
+  max-width: 100%;
+  border-radius: 16px;
+}
+
+/* ===== Form ===== */
+input,
+select,
+textarea {
+  padding: 10px;
+  width: 100%;
+  max-width: 420px;
+  font-size: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #6e1428;
+  color: #fbeff1;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+}
+
+/* ===== Home page hero ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  border-top: 6px solid #8c1c35;
+}
+
+.hero > div {
+  flex: 1;
+  min-width: 260px;
+}
+
+.profile {
+  width: 230px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid #8c1c35;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.small-title {
+  color: #8c1c35;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.btn.outline {
+  background: white;
+  color: #8c1c35;
+  border: 2px solid #8c1c35;
+}
+
+.btn.outline:hover {
+  background: #8c1c35;
+  color: white;
+}
